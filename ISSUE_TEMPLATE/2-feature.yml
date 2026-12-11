@@ -1,0 +1,36 @@
+name: Feature request
+description: Ask for new behaviour or an improvement.
+type: Feature
+projects: ["oventiconsultingdevops/1"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Start with the need, not the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: How you imagine it working (optional but helpful).
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: How soon is this needed?
+      options:
+        - This sprint
+        - This quarter
+        - Nice to have
+    validations:
+      required: true
+  - type: input
+    id: requester
+    attributes:
+      label: Who is asking? (team / stakeholder)
+  - type: textarea
+    id: context
+    attributes:
+      label: Extra context
+      description: Mockups, links, related tickets.

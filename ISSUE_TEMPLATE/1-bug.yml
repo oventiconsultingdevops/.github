@@ -1,0 +1,43 @@
+name: Bug
+description: Something is broken or behaves differently than expected.
+type: Bug
+projects: ["oventiconsultingdevops/1"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error ...
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Blocking — production down or no workaround
+        - High — major feature broken, painful workaround
+        - Medium — annoying but workable
+        - Low — cosmetic or rare
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / version
+      placeholder: e.g. production, staging, v2.4.1, Chrome 131
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, screenshots, links
+      description: Paste error messages or drag files here.

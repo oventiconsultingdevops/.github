@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Not sure which repo? Add a draft on the ticket board
+    url: https://github.com/orgs/oventiconsultingdevops/projects/1
+    about: Add a draft item; it will be moved into the right repo during triage.
